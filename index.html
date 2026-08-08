@@ -22,7 +22,7 @@
         /* Header / Hero Section */
         header {
             text-align: center;
-            padding: 80px 20px 60px;
+            padding: 40px 20px 40px;
             background: radial-gradient(circle at top, #1e293b 0%, #0f172a 100%);
             border-bottom: 1px solid #334155;
         }
@@ -53,7 +53,7 @@
             font-size: 1.25rem;
             color: #94a3b8;
             max-width: 650px;
-            margin: 0 auto 35px;
+            margin: 0 auto 25px;
         }
 
         .btn-download {
@@ -65,6 +65,8 @@
             padding: 16px 40px;
             border-radius: 12px;
             text-decoration: none;
+            border: none;
+            cursor: pointer;
             box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
             transition: all 0.3s ease;
         }
@@ -77,7 +79,7 @@
         /* Features Section */
         .features {
             max-width: 1100px;
-            margin: 60px auto;
+            margin: 40px auto;
             padding: 0 20px;
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -113,6 +115,16 @@
             font-size: 0.95rem;
         }
 
+        /* حاويات الإعلانات */
+        .ad-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 15px 0;
+            overflow: hidden;
+        }
+
         /* Footer */
         footer {
             text-align: center;
@@ -125,17 +137,59 @@
 </head>
 <body>
 
+    <!-- إعلان أعلى الصفحة 728x90 -->
+    <div class="ad-container">
+        <script>
+            atOptions = {
+                'key' : '4f51102fc45972e47f97b378f7cf3789',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {}
+            };
+        </script>
+        <script src="https://www.highperformanceformat.com/4f51102fc45972e47f97b378f7cf3789/invoke.js"></script>
+    </div>
+
     <!-- الهيدر والترحيب -->
     <header>
-        <div class="badge">🔥 مجاني 100% وبدون إعلانات</div>
+        <div class="badge">🔥 مجاني 100%</div>
         <h1>برنامج <span>GR Capture</span></h1>
         <p class="hero-desc">أفضل بديل برامجي للكابشر كارد! اعرض شاشة هاتفك على الكمبيوتر بجودة خارقة وصوت داخلي صافٍ وبدون أي تأخير عبر USB أو Wi-Fi.</p>
         
-        <!-- رابط التحميل الخاص بك -->
-       <a href="https://github.com/gamrevu/gr-capture/releases/latest/download/GR.CapTuer.exe" class="btn-download" target="_blank">
+        <!-- إعلان فوق زر التحميل 300x250 -->
+        <div class="ad-container">
+            <script>
+                atOptions = {
+                    'key' : '9f4b133948a02235b06945a72316dcd7',
+                    'format' : 'iframe',
+                    'height' : 250,
+                    'width' : 300,
+                    'params' : {}
+                };
+            </script>
+            <script src="https://www.highperformanceformat.com/9f4b133948a02235b06945a72316dcd7/invoke.js"></script>
+        </div>
+
+        <!-- زر التحميل المحدث -->
+        <button class="btn-download" onclick="triggerDownloadAndAd()">
             تحميل البرنامج مجاناً 🚀
-        </a>
+        </button>
     </header>
+
+    <!-- إعلان بين الهيدر والميزات 468x60 -->
+    <div class="ad-container">
+        <script>
+            atOptions = {
+                'key' : 'e3efb359a9245f212602c4f58da7e9c6',
+                'format' : 'iframe',
+                'height' : 60,
+                'width' : 468,
+                'params' : {}
+            };
+        </script>
+        <script src="https://www.highperformanceformat.com/e3efb359a9245f212602c4f58da7e9c6/invoke.js"></script>
+    </div>
 
     <!-- الميزات الرئيسية -->
     <section class="features">
@@ -164,10 +218,45 @@
         </div>
     </section>
 
+    <!-- إعلان أسفل الميزات 160x600 -->
+    <div class="ad-container">
+        <script>
+            atOptions = {
+                'key' : 'f5e1231d31c3ee41bf66c1d3a072d9a3',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+            };
+        </script>
+        <script src="https://www.highperformanceformat.com/f5e1231d31c3ee41bf66c1d3a072d9a3/invoke.js"></script>
+    </div>
+
     <!-- الفوتر -->
     <footer>
         <p>تطوير وتصميم <strong>GR Capture</strong> © 2026 جميع الحقوق محفوظة.</p>
     </footer>
+
+    <!-- Social Bar -->
+    <script src="https://pl30755997.effectivecpmnetwork.com/fc/7a/a1/fc7aa1169294b467612259b2dae11ef7.js"></script>
+
+    <!-- سكريبت التحميل والتحويل للإعلان -->
+    <script>
+        function triggerDownloadAndAd() {
+            // 1. فتح رابط Smartlink الإعلاني في تبويب جديد
+            var adUrl = "https://www.effectivecpmnetwork.com/dnt3cd35?key=1c0ac299c94800d42e6a7e8f8385f8d8";
+            window.open(adUrl, '_blank');
+
+            // 2. تحميل البرنامج فوراً للمستخدم
+            var fileUrl = "https://github.com/gamrevu/gr-capture/releases/latest/download/GR.CapTuer.exe";
+            var downloadLink = document.createElement('a');
+            downloadLink.href = fileUrl;
+            downloadLink.download = "GR.CapTuer.exe";
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+        }
+    </script>
 
 </body>
 </html>
